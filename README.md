@@ -4,6 +4,8 @@
 
 # World Models: Definition, Clarification, Distinction, and Boundaries
 
+**Yugui Yu** (YYG Strategy Lab)
+
 Sixth paper of the [human-referential fitting theory](https://github.com/yuyuguilab/practice-fitting-theory) program. The paper extends the program's conceptual toolkit to the term "world model":
 
 - **Definition** — a functional, not an entity, concept: two conditions (action-conditioning C1, component callability C2); three implementation families (written-in, learned, learn-then-formalize).
@@ -21,7 +23,7 @@ tectonic paper_zh.tex   # Chinese edition
 
 Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads the CTAN bundle (including the Fandol CJK fonts used by both editions) over the network; later builds work offline.
 
-## Editions
+## Contents
 
 - `paper.tex` / `paper.pdf` — English
 - `paper_zh.tex` / `paper_zh.pdf` — Chinese
